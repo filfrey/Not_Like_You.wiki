@@ -1,5 +1,5 @@
 <h4>Welcome to the Not Like You wiki!
-
+docs.qz.apps.baml.com:8181/docs/sphinx/qz/html/training/dag/
 <h4>I'm just going to add some future implementations and features that I hope to add later on here.
 <h5>Add more sprites including powerups
 <h5><strike>Money</strike>
